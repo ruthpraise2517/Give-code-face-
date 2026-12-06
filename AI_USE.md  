@@ -1,0 +1,17 @@
+PROMPT 1:
+ Prompt:
+   Here is my Python program. Build a simple, mobile-friendly web page that does exactly the same thing. Keep every rule, number and condition from my code the same. Don't add any new features.
+   (I pasted my Python code)
+ Result:It created the first version of the grade checker website for my Python program.
+
+PROMPT 2:
+ Prompt:
+    Could you make it look nicer like an actual website, you can add something like a graduation cap or something along that line.
+    At the end, could you summarize everything; the subjects, their grades, average and overall verdict.
+    Correction, it's not a mark sheet, it's a grade checker.
+ Results:This improved the website design and added a summary section showing grades, average and overall verdict.
+
+PROMPT 3:
+ Prompt:
+    Could you make it such that you have to click the check grades button before displaying the subjects.
+  Results:This made the Check Grades button display the results only after being clicked.
